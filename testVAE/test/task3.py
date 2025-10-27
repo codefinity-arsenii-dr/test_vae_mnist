@@ -64,7 +64,7 @@ def check3(train_dataset, test_dataset, transform):
         size_ok = len(train_dataset) == 60000 and len(test_dataset) == 10000
 
         if transform_ok and size_ok:
-            display_check(True, "Correct. The MNIST datasets and transformations are properly defined.")
+            display_check(True, "Correct. The MNIST datasets and transformations are properly defined. Here's the next part of the key: D76ASD")
         else:
             display_check(False, "Something is wrong with the transform or dataset sizes.")
     except Exception as e:

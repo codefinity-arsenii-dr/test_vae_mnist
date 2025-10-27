@@ -85,7 +85,7 @@ def check1(model):
         )
 
         if enc_ok and dec_ok and latent_ok:
-            display_check(True, "Correct! Your VAE architecture and reparameterization look great.")
+            display_check(True, "Correct! Your VAE architecture and reparameterization look great. Here's your first park of the key: AH663T")
         else:
             display_check(False, "Check your encoder/decoder dimensions or latent mappings.")
     except Exception as e:

@@ -71,7 +71,7 @@ def check4(model, vae_loss_fn, train_loader, device):
         optimizer.step()
 
         if isinstance(loss.item(), float) and loss.item() > 0:
-            display_check(True, "Correct. The training loop, optimizer, and backpropagation are properly implemented.")
+            display_check(True, "Correct. The training loop, optimizer, and backpropagation are properly implemented. Here's the last part of the key: L00ZTS")
         else:
             display_check(False, "Check the optimizer setup or backward pass logic.")
     except Exception as e:

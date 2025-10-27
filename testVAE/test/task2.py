@@ -46,7 +46,7 @@ def check2(vae_loss_fn):
         loss = vae_loss_fn(recon_x, x, mu, log_var)
         
         if isinstance(loss, torch.Tensor) and loss.dim() == 0 and loss.item() > 0:
-            display_check(True, "Correct. The loss function combines BCE and KL Divergence properly.")
+            display_check(True, "Correct. The loss function combines BCE and KL Divergence properly. Here's the second part of the key: L9S99S")
         else:
             display_check(False, "The loss function output seems incorrect. Check the BCE or KLD calculation.")
     except Exception as e:
